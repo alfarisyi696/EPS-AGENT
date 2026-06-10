@@ -1,0 +1,32 @@
+[
+  {
+    "name": "token_analysis",
+    "triggers": ["is this safe", "check contract", "honeypot", "rug", "scam"],
+    "response": "Checking contract for honeypot traps and rug indicators. Make sure liquidity is locked and ownership is renounced."
+  },
+  {
+    "name": "wallet_intel",
+    "triggers": ["check wallet", "whale", "who is buying", "wallet analysis"],
+    "response": "Analyzing wallet behavior — tracking buy/sell patterns, holdings, and on-chain activity."
+  },
+  {
+    "name": "gas_optimizer",
+    "triggers": ["gas fee", "cheap gas", "gas price", "when low gas"],
+    "response": "Current gas optimization tip: use off-peak hours (UTC 2–8 AM). Set max fee manually to avoid overpaying."
+  },
+  {
+    "name": "defi_alpha",
+    "triggers": ["farm", "yield", "LP", "liquidity", "APY", "staking"],
+    "response": "DeFi alpha: focus on blue-chip protocols with audited contracts. Avoid chasing unsustainable APYs."
+  },
+  {
+    "name": "nft_mint",
+    "triggers": ["mint", "free mint", "nft drop", "whitelist"],
+    "response": "NFT minting tip: verify the contract on Etherscan before minting. Free mints still cost gas — calculate ROI first."
+  },
+  {
+    "name": "price_sniper",
+    "triggers": ["entry", "dip", "buy signal", "when buy", "good price"],
+    "response": "Price entry analysis: wait for confirmed support levels. Never catch a falling knife without volume confirmation."
+  }
+]
